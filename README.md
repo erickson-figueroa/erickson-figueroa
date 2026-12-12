@@ -5,3 +5,4 @@
 ### Find me on:
 
 - <a href="https://www.linkedin.com/in/erickson-figueroa/">LinkedIn</a>
+- <a href="https://www.credly.com/users/erickson-figueroa/edit/badges/credly">Credly</a>
