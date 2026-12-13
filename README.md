@@ -2,7 +2,7 @@
 
 **Microsoft Data Engineer** based in Winnipeg, Canada, open to remote roles worldwide.
 
-I build data platforms on the Microsoft stack: Microsoft Fabric, Azure Data Factory, Azure SQL, SQL Server and Power BI, with Python and PySpark for pipelines and transformations.
+I build data platforms on the Microsoft stack: Microsoft Fabric, Azure Data Factory, Azure SQL, SQL Server and Power BI, with Python, PySpark and T-SQL for pipelines and transformations.
 
 Recent work includes a Microsoft Fabric implementation for reporting with Power BI, SQL Server, Python and Spark SQL, plus data warehouse and ETL work in banking, telecom and the public sector. I have administered SQL Server environments with replication and mirroring, built SSIS packages and SSRS reports, and implemented Power BI and Reporting Services from scratch.
 
